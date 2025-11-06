@@ -1,0 +1,18 @@
+{
+  "name": "charmera-weekly-pic-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "postbuild": "node scripts/fix-dist.js",
+    "build:zip": "node scripts/zip-dist.js",
+    "clean": "rimraf dist *.zip"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.27",
+    "archiver": "^5.3.1",
+    "rimraf": "^5.0.0",
+    "vite": "^7.2.1"
+  }
+}

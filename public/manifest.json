@@ -1,0 +1,18 @@
+{
+  "name": "Charmera Weekly PIC App",
+  "description": "週単位で Charmera カメラの画像を閲覧・編集する拡張機能。",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": { "48": "icons/icon48.png" }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": ["file:///*"]
+}

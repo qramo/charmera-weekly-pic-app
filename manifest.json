@@ -1,0 +1,3 @@
+{
+  "$comment": "manifest.json has been moved to public/manifest.json so Vite will copy it to dist. See public/manifest.json"
+}
